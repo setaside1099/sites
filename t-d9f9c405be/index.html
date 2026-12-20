@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Text list</title>
+<style>
+:root{--g:#F5F1EA;--i:#1C1B19;--a:#1F7A4D;--s:#E7E0D3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--g);color:var(--i);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
+main{max-width:560px;margin:0 auto;padding:22px 16px 60px}
+h1{font-size:26px;margin:0 0 4px}
+.count{margin:0 0 14px;color:#5b574f}
+details{background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 16px}
+summary{font-weight:600;cursor:pointer}
+details p{margin:8px 0 0;font-size:15px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.card{display:grid;grid-template-columns:34px 1fr;gap:4px 10px;background:#fff;border-radius:14px;padding:14px;border:1px solid var(--s)}
+.card.is-done{opacity:.45}
+.info b{display:block;font-size:17px}
+.info small{display:block;color:#5b574f}
+.sample{color:var(--a);font-size:14px}
+.btns{grid-column:2;display:flex;gap:8px;margin-top:8px}
+.b{flex:1;text-align:center;padding:12px 0;border-radius:10px;font-weight:700;text-decoration:none;transition:transform 80ms}
+.b:active{transform:scale(.96)}
+.b:focus-visible,.done input:focus-visible+span{outline:3px solid var(--a);outline-offset:2px}
+.text{background:var(--a);color:#fff}
+.call{background:var(--s);color:var(--i)}
+.done{position:relative;width:30px;height:30px}
+.done input{position:absolute;opacity:0;width:30px;height:30px;margin:0}
+.done span{display:block;width:28px;height:28px;border:2px solid #9b958a;border-radius:8px}
+.done input:checked+span{background:var(--a);border-color:var(--a)}
+.done input:checked+span::after{content:"✓";color:#fff;display:block;text-align:center;font-weight:700;line-height:24px}
+</style></head><body><main>
+<h1>Tap to text</h1>
+<p class="count"><span id="left">19</span> of 19 left</p>
+<details><summary>How this works</summary>
+<p>Tap <b>Text</b>: your messages app opens with the pitch already written. Check it, then press send yourself. Send from your Google Voice number if you have one, so your real number stays private.</p>
+<p>If a text won't send, the number is probably a landline. Tap <b>Call</b> instead and say: “Hi, I'm Otari, a student in LA. I made a free sample website for your business. Can I text or email you the link?”</p>
+<p>If anyone says stop or no, tick them off and never contact them again. Text no more than about 20 a day, during business hours.</p>
+</details>
+<ul>
+<li class="card" data-id="paris-dry-cleaners">
+<label class="done"><input type="checkbox" aria-label="Mark Paris Dry Cleaners as done"><span></span></label>
+<div class="info"><b>Paris Dry Cleaners</b><small>Dry cleaning · Sawtelle · (310) 478-7649</small>
+<a class="sample" href="https://setaside1099.github.io/sites/paris-dry-cleaners/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13104787649?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Paris%20Dry%20Cleaners%3A%20https%3A//setaside1099.github.io/sites/paris-dry-cleaners/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13104787649">Call</a></div>
+</li>
+<li class="card" data-id="nail-45">
+<label class="done"><input type="checkbox" aria-label="Mark Nail 45 as done"><span></span></label>
+<div class="info"><b>Nail 45</b><small>Nail salon · Woodland Hills · (818) 716-4545</small>
+<a class="sample" href="https://setaside1099.github.io/sites/nail-45/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+18187164545?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Nail%2045%3A%20https%3A//setaside1099.github.io/sites/nail-45/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+18187164545">Call</a></div>
+</li>
+<li class="card" data-id="coffee-memes">
+<label class="done"><input type="checkbox" aria-label="Mark Coffee Memes as done"><span></span></label>
+<div class="info"><b>Coffee Memes</b><small>Coffee shop · Silver Lake · (323) 407-6601</small>
+<a class="sample" href="https://setaside1099.github.io/sites/coffee-memes/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13234076601?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Coffee%20Memes%3A%20https%3A//setaside1099.github.io/sites/coffee-memes/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13234076601">Call</a></div>
+</li>
+<li class="card" data-id="k-and-k-donut">
+<label class="done"><input type="checkbox" aria-label="Mark K&amp;K Donut as done"><span></span></label>
+<div class="info"><b>K&amp;K Donut</b><small>Donut shop · Echo Park · (213) 483-7417</small>
+<a class="sample" href="https://setaside1099.github.io/sites/k-and-k-donut/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+12134837417?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20K%26K%20Donut%3A%20https%3A//setaside1099.github.io/sites/k-and-k-donut/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+12134837417">Call</a></div>
+</li>
+<li class="card" data-id="oleas-dry-cleaners">
+<label class="done"><input type="checkbox" aria-label="Mark Olea&#x27;s Dry Cleaners &amp; Laundry as done"><span></span></label>
+<div class="info"><b>Olea&#x27;s Dry Cleaners &amp; Laundry</b><small>Dry cleaning &amp; laundry · Lincoln Heights · (323) 223-0462</small>
+<a class="sample" href="https://setaside1099.github.io/sites/oleas-dry-cleaners/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13232230462?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Olea%27s%20Dry%20Cleaners%20%26%20Laundry%3A%20https%3A//setaside1099.github.io/sites/oleas-dry-cleaners/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13232230462">Call</a></div>
+</li>
+<li class="card" data-id="vine-auto-center">
+<label class="done"><input type="checkbox" aria-label="Mark Vine Auto Center as done"><span></span></label>
+<div class="info"><b>Vine Auto Center</b><small>Auto repair · Los Feliz · (323) 913-9000</small>
+<a class="sample" href="https://setaside1099.github.io/sites/vine-auto-center/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13239139000?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Vine%20Auto%20Center%3A%20https%3A//setaside1099.github.io/sites/vine-auto-center/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13239139000">Call</a></div>
+</li>
+<li class="card" data-id="acurrucame-cafe">
+<label class="done"><input type="checkbox" aria-label="Mark Acurrúcame Café as done"><span></span></label>
+<div class="info"><b>Acurrúcame Café</b><small>Coffee shop · Boyle Heights · (323) 526-7219</small>
+<a class="sample" href="https://setaside1099.github.io/sites/acurrucame-cafe/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13235267219?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Acurr%C3%BAcame%20Caf%C3%A9%3A%20https%3A//setaside1099.github.io/sites/acurrucame-cafe/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13235267219">Call</a></div>
+</li>
+<li class="card" data-id="cafe-los-feliz">
+<label class="done"><input type="checkbox" aria-label="Mark Cafe Los Feliz as done"><span></span></label>
+<div class="info"><b>Cafe Los Feliz</b><small>Café &amp; bakery · Los Feliz · (323) 664-7111</small>
+<a class="sample" href="https://setaside1099.github.io/sites/cafe-los-feliz/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13236647111?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Cafe%20Los%20Feliz%3A%20https%3A//setaside1099.github.io/sites/cafe-los-feliz/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13236647111">Call</a></div>
+</li>
+<li class="card" data-id="gettin-faded-barber">
+<label class="done"><input type="checkbox" aria-label="Mark Gettin&#x27; Faded Barber Shop as done"><span></span></label>
+<div class="info"><b>Gettin&#x27; Faded Barber Shop</b><small>Barber shop · Westchester · (310) 410-3833</small>
+<a class="sample" href="https://setaside1099.github.io/sites/gettin-faded-barber/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13104103833?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Gettin%27%20Faded%20Barber%20Shop%3A%20https%3A//setaside1099.github.io/sites/gettin-faded-barber/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13104103833">Call</a></div>
+</li>
+<li class="card" data-id="maya-eyebrow-threading">
+<label class="done"><input type="checkbox" aria-label="Mark Maya Eyebrow Threading as done"><span></span></label>
+<div class="info"><b>Maya Eyebrow Threading</b><small>Threading salon · North Broadway · (323) 441-0940</small>
+<a class="sample" href="https://setaside1099.github.io/sites/maya-eyebrow-threading/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13234410940?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Maya%20Eyebrow%20Threading%3A%20https%3A//setaside1099.github.io/sites/maya-eyebrow-threading/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13234410940">Call</a></div>
+</li>
+<li class="card" data-id="excellent-donuts">
+<label class="done"><input type="checkbox" aria-label="Mark Excellent Donuts as done"><span></span></label>
+<div class="info"><b>Excellent Donuts</b><small>Donut shop · Century Blvd · (323) 756-6813</small>
+<a class="sample" href="https://setaside1099.github.io/sites/excellent-donuts/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13237566813?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Excellent%20Donuts%3A%20https%3A//setaside1099.github.io/sites/excellent-donuts/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13237566813">Call</a></div>
+</li>
+<li class="card" data-id="coffee-fix-studio-city">
+<label class="done"><input type="checkbox" aria-label="Mark Coffee Fix as done"><span></span></label>
+<div class="info"><b>Coffee Fix</b><small>Coffee shop · Studio City · (818) 358-2112</small>
+<a class="sample" href="https://setaside1099.github.io/sites/coffee-fix-studio-city/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+18183582112?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Coffee%20Fix%3A%20https%3A//setaside1099.github.io/sites/coffee-fix-studio-city/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+18183582112">Call</a></div>
+</li>
+<li class="card" data-id="unique-hair-studio">
+<label class="done"><input type="checkbox" aria-label="Mark Unique Hair Studio as done"><span></span></label>
+<div class="info"><b>Unique Hair Studio</b><small>Barber &amp; hair studio · Hollywood · (213) 260-0244</small>
+<a class="sample" href="https://setaside1099.github.io/sites/unique-hair-studio/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+12132600244?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Unique%20Hair%20Studio%3A%20https%3A//setaside1099.github.io/sites/unique-hair-studio/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+12132600244">Call</a></div>
+</li>
+<li class="card" data-id="bon-bon-tea-granada-hills">
+<label class="done"><input type="checkbox" aria-label="Mark Bon Bon Tea House as done"><span></span></label>
+<div class="info"><b>Bon Bon Tea House</b><small>Boba &amp; tea · Granada Hills · (747) 239-1038</small>
+<a class="sample" href="https://setaside1099.github.io/sites/bon-bon-tea-granada-hills/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+17472391038?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Bon%20Bon%20Tea%20House%3A%20https%3A//setaside1099.github.io/sites/bon-bon-tea-granada-hills/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+17472391038">Call</a></div>
+</li>
+<li class="card" data-id="hot-potato-haus">
+<label class="done"><input type="checkbox" aria-label="Mark Hot Potato Haus and Cafe as done"><span></span></label>
+<div class="info"><b>Hot Potato Haus and Cafe</b><small>Café · Downtown LA · (661) 733-0676</small>
+<a class="sample" href="https://setaside1099.github.io/sites/hot-potato-haus/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+16617330676?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Hot%20Potato%20Haus%20and%20Cafe%3A%20https%3A//setaside1099.github.io/sites/hot-potato-haus/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+16617330676">Call</a></div>
+</li>
+<li class="card" data-id="mias-tattoo">
+<label class="done"><input type="checkbox" aria-label="Mark Mia&#x27;s Tattoo as done"><span></span></label>
+<div class="info"><b>Mia&#x27;s Tattoo</b><small>Tattoo studio · East Hollywood · (323) 522-9898</small>
+<a class="sample" href="https://setaside1099.github.io/sites/mias-tattoo/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13235229898?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Mia%27s%20Tattoo%3A%20https%3A//setaside1099.github.io/sites/mias-tattoo/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13235229898">Call</a></div>
+</li>
+<li class="card" data-id="morning-kitchen">
+<label class="done"><input type="checkbox" aria-label="Mark Morning Kitchen as done"><span></span></label>
+<div class="info"><b>Morning Kitchen</b><small>Breakfast &amp; brunch · Hollywood · (323) 798-4155</small>
+<a class="sample" href="https://setaside1099.github.io/sites/morning-kitchen/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13237984155?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Morning%20Kitchen%3A%20https%3A//setaside1099.github.io/sites/morning-kitchen/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13237984155">Call</a></div>
+</li>
+<li class="card" data-id="beachwood-cleaners">
+<label class="done"><input type="checkbox" aria-label="Mark Beachwood Cleaners &amp; Laundry as done"><span></span></label>
+<div class="info"><b>Beachwood Cleaners &amp; Laundry</b><small>Dry cleaning · Beachwood Canyon · (323) 828-7503</small>
+<a class="sample" href="https://setaside1099.github.io/sites/beachwood-cleaners/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13238287503?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20Beachwood%20Cleaners%20%26%20Laundry%3A%20https%3A//setaside1099.github.io/sites/beachwood-cleaners/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13238287503">Call</a></div>
+</li>
+<li class="card" data-id="vip-tire-automotive">
+<label class="done"><input type="checkbox" aria-label="Mark VIP Tire and Automotive as done"><span></span></label>
+<div class="info"><b>VIP Tire and Automotive</b><small>Tires &amp; auto repair · Mid-City · (323) 939-5544</small>
+<a class="sample" href="https://setaside1099.github.io/sites/vip-tire-automotive/" target="_blank" rel="noopener">See their sample site ↗</a></div>
+<div class="btns"><a class="b text" href="sms:+13239395544?&amp;body=Hi%21%20I%27m%20Otari%2C%20a%20student%20in%20LA.%20I%20made%20a%20free%20sample%20website%20for%20VIP%20Tire%20and%20Automotive%3A%20https%3A//setaside1099.github.io/sites/vip-tire-automotive/%20If%20you%20like%20it%20I%20can%20put%20it%20live%20for%20%2499%20one%20time%2C%20no%20monthly%20fee.%20If%20not%2C%20no%20worries.%20Reply%20STOP%20and%20I%20won%27t%20text%20again.">Text</a><a class="b call" href="tel:+13239395544">Call</a></div>
+</li>
+</ul>
+</main>
+<script>
+const KEY="textlist-done";
+const done=new Set(JSON.parse(localStorage.getItem(KEY)||"[]"));
+const left=document.getElementById("left");
+function sync(){let n=0;document.querySelectorAll(".card").forEach(c=>{const d=done.has(c.dataset.id);c.classList.toggle("is-done",d);c.querySelector("input").checked=d;if(!d)n++;});left.textContent=n;}
+document.querySelectorAll(".card input").forEach(cb=>cb.addEventListener("change",e=>{const id=e.target.closest(".card").dataset.id;e.target.checked?done.add(id):done.delete(id);localStorage.setItem(KEY,JSON.stringify([...done]));sync();}));
+sync();
+</script>
+</body></html>
